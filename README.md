@@ -60,6 +60,14 @@ Two Excel files describing 1,338 policies, joined on `Policy no.`:
 
 The source files are in the `data/` folder.
 
+## Predict for a new customer
+
+```
+python predict.py --age 45 --sex male --bmi 34 --children 2 --smoker yes --region southeast
+```
+
+This prints the predicted charges (about INR 42,100 for this customer). The same BMI for a 30-year-old non-smoking woman changes the prediction by only about INR 300, which shows the smoker × BMI effect found in the analysis.
+
 ## Limitations
 
 - No medical history or claim details, so large claims from non-smokers cannot be predicted well.
