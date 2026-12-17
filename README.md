@@ -14,6 +14,7 @@ An end-to-end data analysis and machine-learning project on 1,338 health-insuran
 | Is smoker status needed? | **Yes.** Smokers cost about 3.8× more; it is the strongest single driver. |
 | Does age create a barrier? | **No,** a steady rise (about ₹267 per year for non-smokers). |
 | BMI-based discounts? | **Targeted yes:** modest for non-smokers, strong case for loadings or wellness incentives for obese smokers. |
+![BMI matters mainly for smokers](figures/Q5_bmi.png)
 
 ## Model
 
