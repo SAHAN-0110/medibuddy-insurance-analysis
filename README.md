@@ -2,6 +2,8 @@
 
 An end-to-end data analysis and machine-learning project on 1,338 health-insurance policies. It answers eight business questions about what drives the amount spent on a policy, then builds, validates and tunes a model that predicts it.
 
+**Full write-up:** [reports/MediBuddy_Insurance_Analysis_Report.pdf](reports/MediBuddy_Insurance_Analysis_Report.pdf)
+
 ## Key findings
 
 | Question | Finding |
