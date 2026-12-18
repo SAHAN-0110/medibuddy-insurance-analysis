@@ -70,6 +70,15 @@ python predict.py --age 45 --sex male --bmi 34 --children 2 --smoker yes --regio
 
 This prints the predicted charges (about INR 42,100 for this customer). The same BMI for a 30-year-old non-smoking woman changes the prediction by only about INR 300, which shows the smoker × BMI effect found in the analysis.
 
+## Cost estimator app
+
+An interactive Streamlit app that estimates the charges for a customer and shows how BMI and age change the estimate.
+
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
 ## Limitations
 
 - No medical history or claim details, so large claims from non-smokers cannot be predicted well.
