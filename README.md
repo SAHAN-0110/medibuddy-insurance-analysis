@@ -4,6 +4,9 @@ An end-to-end data analysis and machine-learning project on 1,338 health-insuran
 
 **Full write-up:** [reports/MediBuddy_Insurance_Analysis_Report.pdf](reports/MediBuddy_Insurance_Analysis_Report.pdf)
 
+**Live app:**  https://medibuddy-insurance-analysis-app-r.streamlit.app/
+
+
 ## Key findings
 
 | Question | Finding |
