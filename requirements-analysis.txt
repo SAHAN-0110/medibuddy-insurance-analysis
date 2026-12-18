@@ -1,0 +1,9 @@
+# Everything needed to re-run the analysis notebook (includes the app/prediction requirements)
+-r requirements.txt
+scipy>=1.11
+statsmodels>=0.14
+xgboost>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+openpyxl>=3.1
+jupyter
