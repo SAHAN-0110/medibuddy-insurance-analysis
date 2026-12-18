@@ -76,6 +76,7 @@ This prints the predicted charges (about INR 42,100 for this customer). The same
 ## Cost estimator app
 
 An interactive Streamlit app that estimates the charges for a customer and shows how BMI and age change the estimate.
+The app has two pages: a cost estimator and a filterable data explorer.
 
 ```
 pip install -r requirements.txt
